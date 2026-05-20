@@ -40,7 +40,7 @@
     "cross-spawn": "^6.0.5",
     "css-loader": "^2.1.1",
     "file-loader": "^3.0.1",
-    "js-yaml": "^3.13.1",
+    "js-yaml": "^4.1.1",
     "lru-cache": "^5.1.1",
     "mini-css-extract-plugin": "0.6.0",
     "optimize-css-assets-webpack-plugin": "^5.0.1",
@@ -58,7 +58,7 @@
     "vuepress-plugin-container": "^2.0.2",
     "webpack": "^4.8.1",
     "webpack-chain": "^6.0.0",
-    "webpack-dev-server": "^3.5.1",
+    "webpack-dev-server": "^5.2.4",
     "webpack-merge": "^4.1.2",
     "webpackbar": "3.2.0"
   },
